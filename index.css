@@ -1,0 +1,22 @@
+body {
+  font-family: sans-serif;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.display-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+.item {
+  background-color: white;
+  border: 1px solid #ddd;
+}

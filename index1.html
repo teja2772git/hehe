@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>SuperMarket</title>
+  </head>
+  <body>
+    <h1>Fruits & Veggies</h1>
+    <div class="container">
+      <div class="item">
+        <img src="image/batter.png" alt="Image of batter" />
+        <h4>Batter</h4>
+        <p class="price">Price:$120</p>
+        <button onclick="addToCart()">Add to Cart</button>
+      </div>
+      <div class="item">
+        <img src="image/biscuit.png" alt="Image of Biscuit" />
+        <h4>Biscuit</h4>
+        <p class="price">$200</p>
+        <button onclick="addToCart('Biscuit',200)">Add to Cart</button>
+      </div>
+      <div class="item">
+        <img src="image/cheese.png" alt="Image of Cheese" />
+        <h4>Cheese</h4>
+        <p class="price">$500</p>
+        <button onclick="addToCart('Cheese',500)">Add to Cart</button>
+      </div>
+      <div class="item">
+        <img src="image/muesli.png" alt="Image of Cheese" />
+        <h4>Muesli</h4>
+        <p class="price">$250</p>
+        <button onclick="addToCart('Muesli',250)">Add to Cart</button>
+      </div>
+      <div class="item">
+        <img src="image/rabdi.png" alt="Image of Rabdi" />
+        <h4>Rabdi</h4>
+        <p class="price">$1000</p>
+        <button onclick="addToCart('Rabdi',1000)">Add to Cart</button>
+      </div>
+      <div class="item">
+        <img src="image/rasgula.png" alt="Image of Rasgulla" />
+        <h4>Rasgulla</h4>
+        <p class="price">$750</p>
+        <button onclick="addToCart('Rasgulla',750)">Add to Cart</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
